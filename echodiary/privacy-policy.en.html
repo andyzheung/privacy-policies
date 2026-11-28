@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="initial-scale=1.0,width=device-width" />
-<title>EchoDiary Privacy Policy</title>
+<title>Echo Diary Privacy Policy</title>
 <style>
   :root { --fg: #17181A; --fg2: #5E626B; --accent: #0D8070; --line: rgba(23,24,26,0.12); --bg: #F2F3F6; }
   @media (prefers-color-scheme: dark) {
@@ -23,24 +23,25 @@
 </style>
 </head>
 <body>
-<h1>EchoDiary Privacy Policy</h1>
-<p class="meta">Effective date: November 24, 2026</p>
+<h1>Echo Diary Privacy Policy</h1>
+<p class="meta">Effective date: November 27, 2026</p>
 <p><b>Developer</b>: Zhang Wenbo (张文博, individual developer)</p>
-<p>EchoDiary (心语记, "the app") is an offline-first voice diary. This policy explains what the app processes, why, where it is stored, when any network access happens, and your rights. The Chinese version prevails in case of any inconsistency.</p>
+<p>Echo Diary (心语记, "the app") is an offline-first voice diary. This policy explains what the app processes, why, where it is stored, when any network access happens, and your rights. The Chinese version prevails in case of any inconsistency.</p>
 
 <h2>1. What we process</h2>
-<p>The app has <b>no server, no account system and no third-party SDKs</b> (no analytics, ads, push or crash reporting), and does not request the network permission itself. EchoDiary stores your diary on your device. We cannot access it. You can choose to export or back up your data as described in section 4.</p>
+<p>The app has <b>no server, no account system and no third-party SDKs</b> (no analytics, ads, push or crash reporting), and does not request the network permission itself. Echo Diary stores your diary on your device. We cannot access it. You can choose to export or back up your data as described in section 4.</p>
 <table>
   <tr><th>Data</th><th>When</th><th>Purpose</th><th>Stored</th><th>Leaves device</th></tr>
-  <tr><td>User content (audio recordings)</td><td>The system speech service captures microphone audio when you start recording</td><td>Offline speech transcription on your device</td><td>The app receives the transcript and <b>does not store</b> the original audio</td><td>No</td></tr>
+  <tr><td>User content (audio recordings)</td><td>The system speech service captures microphone audio when you start recording</td><td>Offline speech transcription on your device</td><td>Original audio is <b>discarded by default</b>. If you turn on Keep original audio, saved diary audio stays encrypted in app-private storage and is removed with its entry</td><td>No</td></tr>
   <tr><td>Diary and follow-up text (transcripts, typed or edited text)</td><td>When you save an entry or follow-up</td><td>Show, review, read aloud and export entries, and revisit follow-ups from the original entry</td><td>App-private database</td><td>No</td></tr>
+  <tr><td>One selected screenshot and confirmed quote</td><td>When you choose Save a quote</td><td>Recognize text on device so you can select and edit it</td><td>Only confirmed text and its save date are stored. The original image is discarded and the home-screen card shows no quote text.</td><td>No</td></tr>
   <tr><td>Mood labels and keywords</td><td>Analyzed on device when saving, and updated when you correct a mood</td><td>Tag entries, build weekly and monthly reports, and find potentially related entries using shared keywords</td><td>App-private database</td><td>No</td></tr>
   <tr><td>Theme names and entry associations</td><td>When you create a theme or confirm adding an entry</td><td>Review related entries in a theme timeline</td><td>App-private database</td><td>No</td></tr>
   <tr><td>Unsaved diary and follow-up drafts</td><td>During transcription or editing, before saving</td><td>Avoid losing content if the app closes</td><td>App-private storage</td><td>No</td></tr>
   <tr><td>Settings (language, reminder, Pro status, consent record)</td><td>When you change settings or purchase</td><td>Keep your preferences and entitlement</td><td>App-private storage</td><td>No</td></tr>
   <tr><td>Purchase records (product ID, order ID, purchase token)</td><td>When you buy or restore Pro, and on launch to verify ownership</td><td>Unlock Pro if you own it</td><td>Handled by HUAWEI IAP; the app only stores "Pro unlocked" locally</td><td>Yes, see section 3</td></tr>
 </table>
-<p>We do <b>not</b> collect device identifiers, location, contacts, call logs, SMS, photos, installed-app lists or clipboard content.</p>
+<p>We do <b>not</b> collect device identifiers, location, contacts, call logs, SMS, your photo library, installed-app lists or clipboard content.</p>
 
 <h2>2. Permissions</h2>
 <table>
@@ -48,22 +49,23 @@
   <tr><td>Microphone</td><td>The first time you use the recording feature</td><td>Record and transcribe your voice on device for entries and follow-ups</td><td>You can still browse entries, view reports and type follow-ups.</td></tr>
 </table>
 <p>You can revoke permissions at any time in the system Settings. The app does not repeatedly ask after you deny.</p>
-<p>If you choose Add in Calendar, EchoDiary prefills a generic title, your chosen time and a daily repeat in the system Calendar. EchoDiary does not read your calendar or pass any diary content. You can cancel or save the event, then edit or remove it in Calendar. The event follows the chosen calendar account and its sync settings and is not deleted if you uninstall EchoDiary.</p>
+<p>The system photo picker allows the app to read only the photo you choose. You can cancel or type the quote yourself.</p>
+<p>If you choose Add in Calendar, Echo Diary prefills a generic title, your chosen time and a daily repeat in the system Calendar. Echo Diary does not read your calendar or pass any diary content. You can cancel or save the event, then edit or remove it in Calendar. The event follows the chosen calendar account and its sync settings and is not deleted if you uninstall Echo Diary.</p>
 
 <h2>3. When the network is used (by system services)</h2>
-<p>Transcription, mood analysis, keyword extraction and diary storage run on device and <b>work offline</b>. EchoDiary does not make network requests directly. System services may use the network in the following cases.</p>
+<p>Transcription, mood analysis, keyword extraction and diary storage run on device and <b>work offline</b>. Echo Diary does not make network requests directly. System services may use the network in the following cases.</p>
 <p>(1) <b>Buying and restoring Pro</b> through HUAWEI In-App Purchases (IAP Kit). Payment happens in the system cashier and may require your HUAWEI ID; <b>the app never sees or stores payment details</b>. After you consent to this policy, the app asks IAP Kit on each launch which products you own so Pro can be restored after reinstalling or switching phones; offline or signed out, this check silently fails. Huawei processes this data under its own privacy policy.</p>
 <p>(2) <b>Offline speech resources</b>: if the offline Mandarin recognition or English voice is not yet installed, the system speech service may download it. No diary content is involved.</p>
 <p>(3) <b>System Calendar and backup</b>: if you save a reminder in Calendar or use system backup, system services may sync data based on the account and settings you choose. See sections 2 and 4.</p>
 
 <h2>4. Storage and retention</h2>
-<p>Entries, follow-ups, drafts, moods, keywords, themes and settings are stored in the app's private directory on your device. We have no server copy. Data is kept until you delete it or uninstall the app. <b>Uninstalling removes the app's private data.</b> TXT, Markdown or PDF files you export (Pro) are saved where you choose and remain after uninstalling. If you use the system Backup &amp; Restore feature, the system may include this app's data in your backup.</p>
+<p>Entries, follow-ups, drafts, moods, keywords, themes and settings are stored in the app's private directory on your device. We have no server copy. Data is kept until you delete it or uninstall the app. <b>Uninstalling removes the app's private data.</b> TXT, Markdown or PDF files you export (Pro) are saved where you choose and remain after uninstalling. If you use the system Backup &amp; Restore feature, the system may include this app's data in your backup. Saved quotes and retained audio are excluded from app backups.</p>
 
 <h2>5. Sharing</h2>
-<p>We do <b>not</b> sell, rent or publicly disclose your personal information. EchoDiary uses HUAWEI In-App Purchases to process orders. See sections 2 through 4 for how system Calendar reminders and backups are handled. We may disclose information when required by law.</p>
+<p>We do <b>not</b> sell, rent or publicly disclose your personal information. Echo Diary uses HUAWEI In-App Purchases to process orders. See sections 2 through 4 for how system Calendar reminders and backups are handled. We may disclose information when required by law.</p>
 
 <h2>6. Your rights</h2>
-<p>You can view and correct entries and moods, delete follow-ups, remove entries from a theme, and delete themes. Deleting an entry also deletes its follow-ups and theme associations. Pro users can export TXT, Markdown or PDF copies. Uninstalling deletes the app's private data. You can <b>withdraw consent</b> in Settings &gt; Withdraw privacy consent. The app then closes and asks again next time. You can also revoke permissions in system Settings. Because we hold no copy of your diary, these actions take effect on your device immediately.</p>
+<p>You can view and correct entries and moods, delete follow-ups, remove entries from a theme, and delete themes. Deleting an entry also deletes its follow-ups and theme associations. Pro users can export TXT, Markdown or PDF copies. Uninstalling deletes the app's private data. You can <b>withdraw consent</b> in Settings &gt; About &gt; Withdraw privacy consent. The app then closes and asks again next time. You can also revoke permissions in system Settings. Because we hold no copy of your diary, these actions take effect on your device immediately.</p>
 
 <h2>7. Children</h2>
 <p>The app is intended for adults and not for children under 14. Minors should use it only with a guardian's consent. Guardians can delete entries, uninstall the app or contact us.</p>
@@ -75,6 +77,6 @@
 <p>Developer: Zhang Wenbo</p>
 <p>Email: <a href="mailto:andyzheung@aliyun.com">andyzheung@aliyun.com</a> — we reply within 15 working days.</p>
 
-<p style="margin-top:2rem"><a href="./user-agreement.en.html">EchoDiary User Agreement</a></p>
+<p style="margin-top:2rem"><a href="./user-agreement.en.html">Echo Diary User Agreement</a></p>
 </body>
 </html>
